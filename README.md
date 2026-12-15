@@ -85,7 +85,6 @@
 
 以下高星 AI 开源项目已同步 Fork 至本账号 [Repositories](https://github.com/jerrywongace?tab=repositories) 便于研究、二开与归档：
 
-- **Agent 框架与个人助理**：`hermes-agent` · `nanobot` · `CowAgent` · `Agent-Reach` · `ai-agent-book`
-- **工作流、RAG 与 MCP 生态**：`dify` · `awesome-llm-apps` · `servers`（MCP Reference Servers）
-- **AI 编程与技能体系**：`learn-claude-code` · `Codewhale` · `oh-my-pi` · `skills` · `agent-skills`
-- **浏览器与视频自动化**：`browser-use` · `video-use`
+- **Agent 框架与工程实践**：[`hermes-agent`](https://github.com/jerrywongace/hermes-agent) · [`Agent-Reach`](https://github.com/jerrywongace/Agent-Reach) · [`ai-agent-book`](https://github.com/jerrywongace/ai-agent-book)
+- **工作流、RAG 与 MCP 生态**：[`dify`](https://github.com/jerrywongace/dify) · [`awesome-llm-apps`](https://github.com/jerrywongace/awesome-llm-apps) · [`servers`](https://github.com/jerrywongace/servers)（MCP Reference Servers）
+- **AI 编程与浏览器自动化**：[`learn-claude-code`](https://github.com/jerrywongace/learn-claude-code) · [`browser-use`](https://github.com/jerrywongace/browser-use)
